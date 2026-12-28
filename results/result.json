@@ -1,0 +1,17 @@
+{
+ "name": "unsb_depict",
+ "group": "B8",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, NMI above random assignment + 0.05",
+ "metric": "NMI",
+ "value": 0.3906,
+ "chance": 0.0268,
+ "first10_loss": 0.13315,
+ "last10_loss": 0.0253,
+ "gpu_h": 0.005,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-29 07:38",
+ "notes": "DEPICT (Dizaji et al. 2017): convolutional autoencoder + softmax clustering head on the code; targets Q = P / sqrt(sum P) normalised (balanced), loss KL(Q || P) + reconstruction (weight 1); head initialised from k-means after 1000 autoencoder steps; ACC 0.303, 36 clusters used, 4000 steps; seed 777"
+}
